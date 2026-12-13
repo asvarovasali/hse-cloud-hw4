@@ -33,4 +33,22 @@ eth0  UP       10.42.0.14/24 metric 100 fe80::d20d:f1ff:fecb:cceb/64
 
 ## Скриншоты
 
-Пять скриншотов находятся в папке `evidence` внутри [архива с отчётом](hw4-cloud-6.zip).
+### Вход в консоль Yandex Cloud
+
+![Вход в консоль Yandex Cloud](https://github.com/user-attachments/assets/43faefa2-d738-4275-8a36-b9f7ad3df130)
+
+### Облачная сеть
+
+![Облачная сеть](https://github.com/user-attachments/assets/7e605b9d-bc64-4326-b8b0-cb83988e062e)
+
+### Подсеть и диапазон адресов
+
+![Подсеть и диапазон адресов](https://github.com/user-attachments/assets/6ed7b82a-95e3-4fca-87fb-f0f5d35b5cb4)
+
+### ВМ в статусе Running и привязка к подсети
+
+![ВМ в статусе Running и привязка к подсети](https://github.com/user-attachments/assets/bd01afa8-886d-4bd1-b7c7-a983c809c4f4)
+
+### Результаты команд по SSH
+
+![Результаты команд по SSH](https://github.com/user-attachments/assets/78d8085f-bb4b-4cb9-aa88-fb940f56798f)
